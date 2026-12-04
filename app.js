@@ -20,9 +20,9 @@ const db = firebase.database();
 // CONSTANTS
 // ============================================================
 const NUM_PICKS = 3;
-const NUM_PLAYERS = 4;
-const PLAYER_COLORS = ['avatar-1', 'avatar-2', 'avatar-3', 'avatar-4'];
-const PLAYER_NAMES = ['Tristan', 'Josh', 'Scott', 'Cole'];
+const NUM_PLAYERS = 5;
+const PLAYER_COLORS = ['avatar-1', 'avatar-2', 'avatar-3', 'avatar-4', 'avatar-5'];
+const PLAYER_NAMES = ['Tristan', 'Josh', 'Scott', 'Cole', 'Matthew'];
 const PICK_TYPES = ['Game Line', 'Spread', 'Over/Under', 'Moneyline', 'Player Prop'];
 const PLACEHOLDERS = [
   ['e.g. Chiefs -3.5 vs Ravens', 'e.g. Mahomes 275+ pass yds', 'e.g. Travis Kelce 5+ receptions'],
