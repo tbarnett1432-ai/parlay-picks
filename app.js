@@ -28,7 +28,8 @@ const PLACEHOLDERS = [
   ['e.g. Chiefs -3.5 vs Ravens', 'e.g. Mahomes 275+ pass yds', 'e.g. Travis Kelce 5+ receptions'],
   ['e.g. 49ers ML vs Seahawks', 'e.g. Derrick Henry 80+ rush yds', 'e.g. Josh Allen 2+ pass TDs'],
   ['e.g. Cowboys +7 vs Eagles', 'e.g. Lamar Jackson 1+ rush TD', 'e.g. CeeDee Lamb 60+ rec yds'],
-  ['e.g. Lions -6.5 vs Vikings', 'e.g. Tyreek Hill 90+ rec yds', 'e.g. Jared Goff 250+ pass yds']
+  ['e.g. Lions -6.5 vs Vikings', 'e.g. Tyreek Hill 90+ rec yds', 'e.g. Jared Goff 250+ pass yds'],
+  ['e.g. Bills -2.5 vs Jets', 'e.g. Jalen Hurts 2+ pass TDs', 'e.g. A.J. Brown 70+ rec yds']
 ];
 
 // ============================================================
