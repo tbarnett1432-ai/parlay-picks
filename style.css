@@ -334,3 +334,18 @@ h1 { text-align: center; font-size: 28px; color: #fff; margin-bottom: 4px; lette
   }
 }
 
+
+
+/* ===== RULES TAB ===== */
+.rules-header { margin: 8px 0 22px; }
+.rules-header h2 { color: #e8f0f8; margin-bottom: 6px; }
+.rules-header p { color: #7a8a9e; font-size: 14px; }
+.rules-list { display: grid; gap: 16px; }
+.rule-card {
+  background: #111e2b; border: 1px solid #26384a; border-radius: 12px;
+  padding: 20px 22px;
+}
+.rule-card h3 { color: #7edcbe; font-size: 16px; margin-bottom: 12px; }
+.rule-card ul { margin: 0; padding-left: 22px; }
+.rule-card li { color: #c8d6e5; line-height: 1.65; margin: 8px 0; }
+.rule-card strong { color: #f1f5f9; }

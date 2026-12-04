@@ -17,6 +17,7 @@
     <button class="tab-btn active" data-tab="entry">✏️ Enter Picks</button>
     <button class="tab-btn" data-tab="summary">📋 Review Parlay</button>
     <button class="tab-btn" data-tab="history">📊 History</button>
+    <button class="tab-btn" data-tab="rules">📜 Rules</button>
   </div>
 
   <!-- ENTRY TAB -->
@@ -106,6 +107,39 @@
     <div id="player-records" class="player-records-section"></div>
     <div id="history-container"></div>
     <div id="no-history" class="no-history" style="display:none;">No past weeks yet — check back after this week!</div>
+  </div>
+
+  <!-- RULES TAB -->
+  <div id="rules-tab" class="tab-content">
+    <div class="rules-header">
+      <h2>📜 Parlay Rules</h2>
+      <p>Know the rules. Avoid becoming the Bozo.</p>
+    </div>
+
+    <div class="rules-list">
+      <section class="rule-card">
+        <h3>🤡 Automatic Bozo Rules</h3>
+        <ul>
+          <li>If you bet for or against your own team and the pick loses, you are automatically Bozo. <strong>Player props are excluded.</strong></li>
+          <li>If you take a line of <strong>-200 or more</strong> and it loses, you are automatically Bozo.</li>
+        </ul>
+      </section>
+
+      <section class="rule-card">
+        <h3>📉 Weekly Bozo</h3>
+        <ul>
+          <li>The player or players with the fewest correct picks are Bozo for the following week.</li>
+          <li>If there is a tie, the tied players split the entry.</li>
+        </ul>
+      </section>
+
+      <section class="rule-card">
+        <h3>⏰ Pick Deadline</h3>
+        <ul>
+          <li>All picks must be submitted by <strong>6:30 PM CST every Thursday</strong>.</li>
+        </ul>
+      </section>
+    </div>
   </div>
 
   <!-- Firebase SDK -->
